@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "748017257105",
+    "project_id": "cooli-7a578",
+    "storage_bucket": "cooli-7a578.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748017257105:android:00c25a491622080f518d30",
+        "android_client_info": {
+          "package_name": "com.example.cooliapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "748017257105-ba7e4dr5uoaubs4rsei79skupbfgemmq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cooliapp",
+            "certificate_hash": "cdb60ca40929c4701b7675feb9d371e2ee020549"
+          }
+        },
+        {
+          "client_id": "748017257105-dbbodflmts0iuj8osouoncb4lik3fagm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3WKPTL-QmnXwxCNUBAJydtvwQv4Br890"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "748017257105-dbbodflmts0iuj8osouoncb4lik3fagm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
